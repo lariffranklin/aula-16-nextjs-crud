@@ -1,5 +1,9 @@
 # Aula-16-nextjs-crud
 
+## Integrantes
+- Larissa Faustino - 2018016327
+- Sabrina Barroso - 2022011603
+
 
 ![Home Page](home-page.png)
 
